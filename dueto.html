@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>Dueto</title>
+
+  <!-- Conecta o CSS -->
+  <link rel="stylesheet" href="dueto.css" />
+  <!-- Conecta o JS -->
+  <script src="dueto.js"></script>
+
+  <!-- Deixar o carregamento da fonte mais rápido -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+  <!-- Fonte Mitr usada no jogo -->
+  <link href="https://fonts.googleapis.com/css2?family=Mitr:wght@200;300;400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+  <!-- Título do jogo -->
+  <h1>DUETO</h1>
+
+  <main>
+    <!-- Container com as duas grades lado a lado -->
+    <div id="grades-container">
+
+      <!-- Grade 1 -->
+      <div id="grade1" class="grade-do-jogo">
+        <!-- 6 linhas × 5 letras (igual ao Termo, só que aqui são duas grades) -->
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+      </div>
+
+      <!-- Grade 2 -->
+      <div id="grade2" class="grade-do-jogo">
+        <!-- Mesma estrutura - 6 linhas × 5 letras -->
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+        <div class="linha">
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+          <input class="letra" maxlength="1" />
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Teclado virtual -->
+  <section id="teclado-do-jogo">
+    <!-- Primeira linha -->
+    <button class="teclado">Q</button>
+    <button class="teclado">W</button>
+    <button class="teclado">E</button>
+    <button class="teclado">R</button>
+    <button class="teclado">T</button>
+    <button class="teclado">Y</button>
+    <button class="teclado">U</button>
+    <button class="teclado">I</button>
+    <button class="teclado">O</button>
+    <button class="teclado">P</button>
+
+    <!-- Segunda linha -->
+    <section id="meio">
+      <button class="teclado">A</button>
+      <button class="teclado">S</button>
+      <button class="teclado">D</button>
+      <button class="teclado">F</button>
+      <button class="teclado">G</button>
+      <button class="teclado">H</button>
+      <button class="teclado">J</button>
+      <button class="teclado">K</button>
+      <button class="teclado">L</button>
+      <button class="backspace"><img src="delete.png" alt="Delete" /></button>
+    </section>
+
+    <!-- Terceira linha -->
+    <section id="fim">
+      <button class="teclado">Z</button>
+      <button class="teclado">X</button>
+      <button class="teclado">C</button>
+      <button class="teclado">V</button>
+      <button class="teclado">B</button>
+      <button class="teclado">N</button>
+      <button class="teclado">M</button>
+      <button class="enter">ENTER</button>
+    </section>
+  </section>
+</body>
+</html>

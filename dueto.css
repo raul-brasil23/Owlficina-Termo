@@ -1,0 +1,128 @@
+/* Base */
+body {
+  margin: 0;
+  font-family: "Mitr", sans-serif;
+  background-color: #6e5c62;
+}
+
+/* Centraliza o título DUETO */
+h1 {
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+/* Linha inativa fica cinza */
+.linha-inativa input {
+	background-color: #615458;
+	border-radius: 5px;
+	border: 4px solid #615458;
+}
+
+/* Grades lado a lado */
+#grades-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 48px;
+  margin-top: 80px;
+  flex-wrap: wrap;
+}
+
+.grade-do-jogo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.linha {
+  display: flex;
+  gap: 6px;
+}
+
+/* Quadrados de cada letra */
+.letra {
+  width: 70px;
+  height: 70px;
+  font-size: 65px;
+  text-align: center;
+  background: transparent;
+  border: 4px solid #4C4347;
+  border-radius: 8%;
+  color: #fff;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Teclado virtual */
+#teclado-do-jogo {
+  padding-top: 24px;
+  width: min(720px, 95vw);
+  margin: 0 auto 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+/* Estilo padrão dos botões */
+button {
+  width: 50px;
+  height: 50px;
+  font-size: 25px;
+  margin: 5px;
+  background-color: #4C4347;
+  color: #fff;
+  border-radius: 8%;
+  border: none;
+  font-weight: 1000;
+}
+
+#meio {
+  justify-content: center;
+  display: flex;
+}
+
+#fim {
+  width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin: auto;
+}
+
+/* Botões Delete e Enter*/
+.backspace, .enter {
+  width: 110px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 20px;
+}
+
+/* Estados das letras */
+.letra.correta {
+  background-color: #6aaa64; /* letra certa e no lugar certo */
+  color: #fff;
+  border-color: #6aaa64;
+}
+
+.letra.presente {
+  background-color: #c9b458; /* letra certa mas no lugar errado */
+  color: #fff;
+  border-color: #c9b458;
+}
+
+.letra.ausente {
+  background-color: #787c7e; /* letra não existe na palavra */
+  color: #fff;
+  border-color: #787c7e;
+}
+
+.letra.espera {
+  background-color: #615458; /* letras das linhas futuras */
+  border: 4px solid #615458;
+  border-radius: 5px;
+}

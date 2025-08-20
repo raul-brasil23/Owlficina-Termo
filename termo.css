@@ -1,0 +1,134 @@
+/* Fonte padrão e fundo do site */
+body {
+    font-family: "Mitr", sans-serif;
+    background-color: #6e5c62;
+}
+
+/* Título principal */
+h1 {
+    text-align: center;
+    color: white;
+    font-weight: 700;
+    font-size: 40px;
+    margin-top: 50px;
+}
+
+/* Grade principal do jogo (onde ficam as tentativas) */
+#grade-do-jogo {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  width: 500px;
+  height: 450px;
+  margin: auto;
+  margin-top: 80px;
+}
+
+/* Cada quadradinho da letra */
+.letra {
+  width: 70px;
+  height: 70px;
+  font-size: 65px;
+  text-align: center;
+  background-color: transparent; /* fundo começa transparente */
+  border: 4px solid #4C4347;
+  border-radius: 8%;
+  margin: 2px;
+  color: white;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+/* Cada linha da grade */
+.linha {
+  display: flex;
+  gap: 5px; /* espaço entre as letras */
+  margin-bottom: 5px;
+}
+
+/* Área do teclado virtual */
+#teclado-do-jogo {
+    padding-top: 100px;
+    width: 600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    flex-direction: row;
+    margin: auto;
+}
+
+/* Estilo geral dos botões do teclado virtual */
+button {
+    width: 50px;
+    height: 50px;
+    font-size: 25px;
+    margin: 5px;
+    background-color: #4C4347;
+    color: white;
+    border-radius: 8%;
+    border: none;
+    font-weight: 1000;
+}
+
+/* Linha do meio do teclado */
+#meio {
+    justify-content: center;
+    display: flex;
+}
+
+/* Última linha do teclado */
+#fim {
+  width: 600px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  margin: auto;
+}
+
+/* Botão Delete */
+.backspace {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 110px;
+  margin-left: 20px;
+}
+
+/* Botão Enter */
+.enter {
+    width: 110px;
+    margin-left: 20px;
+}
+
+/* Estados das letras e cores correspondentes */
+.letra.correta {
+  background-color: #6aaa64; /* letra certa e no lugar certo */
+  color: white;
+  border-color: #6aaa64;
+}
+
+.letra.presente {
+  background-color: #c9b458; /* letra certa mas no lugar errado */
+  color: white;
+  border-color: #c9b458;
+}
+
+.letra.ausente {
+  background-color: #787c7e; /* letra não existe na palavra */
+  color: white;
+  border-color: #787c7e;
+}
+
+/* Letras da linha ativa */
+.letra.ativas {
+	background-color: transparent;
+}
+
+/* Letras das próximas linhas */
+.letra.espera {
+	background-color: #615458;
+	border-radius: 5px;
+	border: 4px solid #615458;
+}
